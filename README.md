@@ -12,10 +12,12 @@ Supports booting tethered with arbitrary SBL1 via lk4edl, from SDCard.
 
 ### Not working (tethered boot):
 On board EMMC (unresponsive in Android kernel)  
-Booting from SDCard works only with volume key - (idk why, without - device goos to 9008)
+Booting from SDCard works only with volume key - (idk why, without - device goos to 9008)    
 lk4edl not booting from cold boot
 
 ## Notes
 sbl1, firehose from ENG ROM and all tested on ENG ROM    
 Unofficial bootloader unlock NOT POSSIBLE on redmi 7a/8a/8 (stock aboot checks xiaomi token in RPMB)    
 rpmb re-provisioning is possible    
+
+My redmi 7a dead and for continue i`m need buy new redmi 7a
