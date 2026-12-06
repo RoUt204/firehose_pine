@@ -20,4 +20,4 @@ sbl1, firehose from ENG ROM and all tested on ENG ROM
 Unofficial bootloader unlock NOT POSSIBLE on redmi 7a/8a/8 (stock aboot checks xiaomi token in RPMB)    
 rpmb re-provisioning is possible    
 
-My redmi 7a dead and for continue i`m need buy new redmi 7a
+My redmi 7a dead and for continue i need buy new redmi 7a
